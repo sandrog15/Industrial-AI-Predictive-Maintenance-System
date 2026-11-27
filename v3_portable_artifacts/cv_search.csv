@@ -1,0 +1,5 @@
+model,cv_average_precision,parameters
+Logistic Regression + FE,0.5131693790534722,"{""model__class_weight"": null, ""model__C"": 10}"
+Decision Tree + FE,0.8809071007726702,"{""model__min_samples_leaf"": 10, ""model__max_depth"": 6, ""model__class_weight"": null}"
+Random Forest + FE,0.9146693651033084,"{""model__n_estimators"": 250, ""model__min_samples_leaf"": 2, ""model__max_features"": 0.8, ""model__max_depth"": 16, ""model__class_weight"": null}"
+XGBoost + FE,0.8916074365142915,"{""model__subsample"": 1.0, ""model__scale_pos_weight"": 1, ""model__n_estimators"": 120, ""model__min_child_weight"": 1, ""model__max_depth"": 3, ""model__learning_rate"": 0.08, ""model__colsample_bytree"": 1.0}"
