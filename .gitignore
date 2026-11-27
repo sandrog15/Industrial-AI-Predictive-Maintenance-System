@@ -1,0 +1,16 @@
+.venv/
+.venv*/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.env.*
+.streamlit/secrets.toml
+.vscode/
+.idea/
+v3_artifacts/
+maintenance_v3*.zip
+*.log
+.DS_Store
+Thumbs.db
