@@ -7,6 +7,8 @@
 ![XGBoost](https://img.shields.io/badge/Model-XGBoost-245B78)
 ![Streamlit](https://img.shields.io/badge/Dashboard-Streamlit-FF4B4B?logo=streamlit&logoColor=white)
 ![Explainable AI](https://img.shields.io/badge/XAI-TreeSHAP-168477)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://industrial-ai-maintenance.streamlit.app)
+
 
 A personal AI engineering portfolio project that classifies machine failure conditions using the AI4I 2020 synthetic dataset. It combines physics-informed feature engineering, imbalanced classification, model selection and a Streamlit dashboard with local TreeSHAP explanations.
 
